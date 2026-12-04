@@ -40,7 +40,7 @@ import time
 
 led = neopixel.NeoPixel(
                     board.NEOPIXEL, # LED pin
-                    1, # Number of LEDs
+                    6, # Number of LEDs
                     brightness=0.2, # LED brightness
                     auto_write=False, # Do not update LED automatically
                     pixel_order=neopixel.GRB # Color order

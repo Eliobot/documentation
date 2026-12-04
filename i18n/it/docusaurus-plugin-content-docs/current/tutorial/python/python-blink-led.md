@@ -47,7 +47,7 @@ Ora che le nostre librerie sono nel nostro progetto, potremo utilizzare le funzi
 Iniziamo dichiarando il nostro LED con la seguente funzione:
 
 ```python
-pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
+pixel = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.3)
 ```
 
 ``pixel`` questo è il nome che diamo al nostro LED
@@ -56,7 +56,7 @@ pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
 board.NEOPIXEL nous permet de définir où est branchée la LED sur la carte de Eliobot
 ```
 
-C'è solo un LED collegato a questa posizione, quindi 1
+I 6 LED di Eliobot sono collegati in catena in questa posizione, quindi 6. Sui primi Eliobot, che ne hanno uno solo, il programma funziona lo stesso.
 
 Infine puoi regolare la luminosità con luminosità che va da 0 a 1
 
@@ -149,7 +149,7 @@ import board
 import neopixel
 import time
 
-pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
+pixel = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.3)
 
 while True:
 	pixel.fill((255, 0, 0))

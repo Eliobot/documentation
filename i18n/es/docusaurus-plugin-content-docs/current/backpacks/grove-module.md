@@ -48,7 +48,7 @@ button = digitalio.DigitalInOut(board.IO2)
 button.direction = digitalio.Direction.INPUT
 
 # Built in Neopixel declaration
-pixels = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.2, auto_write=False, pixel_order=neopixel.GRB)
+pixels = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.2, auto_write=False, pixel_order=neopixel.GRB)
 
 
 while True:

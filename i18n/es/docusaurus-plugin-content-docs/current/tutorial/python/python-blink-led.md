@@ -47,7 +47,7 @@ Ahora que nuestras bibliotecas están en nuestro proyecto, podremos usar las fun
 Empezamos declarando nuestro LED con la siguiente función:
 
 ```python
-pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
+pixel = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.3)
 ```
 
 ``pixel`` es el nombre que le damos a nuestro LED
@@ -56,7 +56,7 @@ pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
 board.NEOPIXEL nos permite definir dónde está conectada la LED en la placa de Eliobot
 ```
 
-Sólo hay un LED conectado a esta ubicación, de ahí el 1
+Los 6 LED de Eliobot están conectados en cadena en este lugar, de ahí el 6. En los primeros Eliobot, que solo tienen uno, el programa también funciona.
 
 Finalmente puedes ajustar el brillo con un brillo que oscila entre 0 y 1.
 
@@ -149,7 +149,7 @@ import board
 import neopixel
 import time
 
-pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
+pixel = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.3)
 
 while True:
 	pixel.fill((255, 0, 0))

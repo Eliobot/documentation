@@ -47,7 +47,7 @@ Acum că bibliotecile noastre sunt în proiectul nostru, vom putea folosi funcț
 Începem prin a ne declara LED-ul cu următoarea funcție:
 
 ```python
-pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
+pixel = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.3)
 ```
 
 ``pixel`` acesta este numele pe care îl dăm LED-ului nostru
@@ -56,7 +56,7 @@ pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
 board.NEOPIXEL nous permet de définir où est branchée la LED sur la carte de Eliobot
 ```
 
-Există un singur LED conectat la această locație, de unde și 1
+Cele 6 LED-uri ale lui Eliobot sunt conectate în lanț în acest loc, de unde și 6. Pe primii Eliobot, care au un singur LED, programul funcționează la fel.
 
 În cele din urmă, puteți regla luminozitatea cu luminozitate cuprinsă între 0 și 1
 
@@ -149,7 +149,7 @@ import board
 import neopixel
 import time
 
-pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
+pixel = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.3)
 
 while True:
 	pixel.fill((255, 0, 0))

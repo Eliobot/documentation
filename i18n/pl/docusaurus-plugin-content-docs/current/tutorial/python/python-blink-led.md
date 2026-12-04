@@ -47,7 +47,7 @@ Teraz, gdy nasze biblioteki znajdują się w naszym projekcie, będziemy mogli k
 Zaczynamy od zadeklarowania naszej diody LED za pomocą następującej funkcji:
 
 ```python
-pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
+pixel = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.3)
 ```
 
 ``pixel`` to nazwa, którą nadajemy naszej diodzie LED
@@ -56,7 +56,7 @@ pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
 board.NEOPIXEL nous permet de définir où est branchée la LED sur la carte de Eliobot
 ```
 
-Do tego miejsca jest podłączona tylko jedna dioda LED, stąd 1
+W tym miejscu podłączonych jest łańcuchowo 6 diod LED Eliobota, stąd 6. Na pierwszych Eliobotach, które mają tylko jedną, program też działa.
 
 Wreszcie możesz dostosować jasność w zakresie jasności od 0 do 1
 
@@ -149,7 +149,7 @@ import board
 import neopixel
 import time
 
-pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
+pixel = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.3)
 
 while True:
 	pixel.fill((255, 0, 0))

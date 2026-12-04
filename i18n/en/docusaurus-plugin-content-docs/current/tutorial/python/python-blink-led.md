@@ -47,7 +47,7 @@ Now that our libraries are in our project, we will be able to use the functions 
 We start by declaring our LED with the following function:
 
 ```python
-pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
+pixel = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.3)
 ```
 
 ``pixel`` is the name we give to our LED
@@ -56,7 +56,7 @@ pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
 board.NEOPIXEL tells us where the LED is connected on Eliobot's board
 ```
 
-There is only one LED connected to this location, hence the 1
+Eliobot’s 6 LEDs are chained at this location, hence the 6. On the first Eliobots, which have only one, the program works too.
 
 Finally you can adjust the brightness with brightness ranging from 0 to 1
 
@@ -149,7 +149,7 @@ import board
 import neopixel
 import time
 
-pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
+pixel = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.3)
 
 while True:
 	pixel.fill((255, 0, 0))

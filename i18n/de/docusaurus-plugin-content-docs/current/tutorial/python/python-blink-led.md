@@ -47,7 +47,7 @@ Da sich unsere Bibliotheken nun in unserem Projekt befinden, können wir die dar
 Wir beginnen damit, unsere LED mit der folgenden Funktion zu deklarieren:
 
 ```python
-pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
+pixel = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.3)
 ```
 
 „`pixel`“ ist der Name, den wir unserer LED geben
@@ -56,7 +56,7 @@ pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
 board.NEOPIXEL sagt uns, wo die LED auf Eliobots Platine angeschlossen ist
 ```
 
-An dieser Stelle ist nur eine LED angeschlossen, daher die 1
+An dieser Stelle sind die 6 LEDs von Eliobot in Reihe angeschlossen, daher die 6. Bei den ersten Eliobots, die nur eine LED haben, funktioniert das Programm genauso.
 
 Schließlich können Sie die Helligkeit mit einem Helligkeitsbereich von 0 bis 1 anpassen
 
@@ -149,7 +149,7 @@ import board
 import neopixel
 import time
 
-pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
+pixel = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.3)
 
 while True:
 	pixel.fill((255, 0, 0))

@@ -47,7 +47,7 @@ Nu onze bibliotheken deel uitmaken van ons project, kunnen we de functies die ze
 We beginnen met het declareren van onze LED met de volgende functie:
 
 ```python
-pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
+pixel = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.3)
 ```
 
 ``pixel`` dit is de naam die we aan onze LED geven
@@ -56,7 +56,7 @@ pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
 board.NEOPIXEL nous permet de définir où est branchée la LED sur la carte de Eliobot
 ```
 
-Op deze locatie is slechts één LED aangesloten, vandaar de 1
+Op deze locatie zijn de 6 leds van Eliobot in een keten aangesloten, vandaar de 6. Op de eerste Eliobots, die er maar één hebben, werkt het programma ook.
 
 Ten slotte kunt u de helderheid aanpassen met een helderheid variërend van 0 tot 1
 
@@ -149,7 +149,7 @@ import board
 import neopixel
 import time
 
-pixel = neopixel.NeoPixel(board.NEOPIXEL, 1, brightness=0.3)
+pixel = neopixel.NeoPixel(board.NEOPIXEL, 6, brightness=0.3)
 
 while True:
 	pixel.fill((255, 0, 0))
