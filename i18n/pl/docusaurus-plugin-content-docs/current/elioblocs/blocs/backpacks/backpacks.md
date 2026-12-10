@@ -6,10 +6,10 @@ description: "Eliobbloki - Plecaki"
 
 Klocki plecaka pozwalają na kontrolowanie akcesoriów Eliobota.
 
-## ŻÓŁW PRZYCISKOWY
+## STRZAŁKI {#fleches}
 
 :::warning
-Uwaga, aby móc skorzystać z Eliobota, należy go wyposażyć w plecak z żółwiem na guziki.
+Aby korzystać z tego bloku, Eliobot musi być wyposażony w backpack Strzałki.
 :::
 
 ### Program z przyciskami
@@ -20,7 +20,7 @@ Uwaga, aby móc skorzystać z Eliobota, należy go wyposażyć w plecak z żół
 
 **Definicja**:
 
-Blok ten umożliwia wykorzystanie plecaka z żółwim guzikiem do sterowania Eliobotem.
+Ten blok umożliwia sterowanie Eliobotem za pomocą backpacka Strzałki.
 Dla każdego przycisku rejestrujemy czynności do wykonania (do przodu, do tyłu, skręć w lewo, skręć w prawo).
 Następnie, po nagraniu sekwencji, możesz ją odtworzyć, naciskając środkowy przycisk.
 

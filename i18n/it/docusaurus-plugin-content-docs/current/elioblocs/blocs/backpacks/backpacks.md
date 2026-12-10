@@ -6,10 +6,10 @@ description: "Eliobloc - Zaini"
 
 I blocchi dello zaino ti consentono di controllare gli accessori di Eliobot.
 
-## PULSANTE TARTARUGA
+## FRECCE {#fleches}
 
 :::warning
-Attenzione, per essere utilizzato, Eliobot deve essere dotato dello zaino tartaruga con bottoni.
+Per usare questo blocco, Eliobot deve essere dotato del backpack Frecce.
 :::
 
 ### Programma con pulsanti
@@ -20,7 +20,7 @@ Attenzione, per essere utilizzato, Eliobot deve essere dotato dello zaino tartar
 
 **Definizione**:
 
-Questo blocco ti consente di utilizzare lo zaino con i pulsanti della tartaruga per controllare Eliobot.
+Questo blocco ti consente di controllare Eliobot con il backpack Frecce.
 Registriamo le azioni da eseguire (avanti, indietro, gira a sinistra, gira a destra) per ciascun pulsante.
 Poi, una volta registrata la sequenza, potrai riprodurla premendo il pulsante centrale.
 

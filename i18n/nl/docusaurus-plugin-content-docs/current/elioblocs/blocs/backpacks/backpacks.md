@@ -6,10 +6,10 @@ description: "Elioblocs - Rugzakken"
 
 Met rugzakblokken kun je de accessoires van Eliobot besturen.
 
-## KNOOPSCHILDPAD
+## PIJLEN {#fleches}
 
 :::warning
-Let op: om Eliobot te kunnen gebruiken, moet deze zijn uitgerust met de schildpadrugzak met knopen.
+Om dit blok te gebruiken, moet Eliobot uitgerust zijn met de backpack Pijlen.
 :::
 
 ### Programma met knoppen
@@ -20,7 +20,7 @@ Let op: om Eliobot te kunnen gebruiken, moet deze zijn uitgerust met de schildpa
 
 **Definitie** :
 
-Met dit blok kun je de schildpadknoprugzak gebruiken om Eliobot te besturen.
+Met dit blok kun je Eliobot besturen met de backpack Pijlen.
 Voor elke knop registreren we de uit te voeren acties (vooruit, achteruit, linksaf, rechtsaf).
 Zodra de reeks is opgenomen, kunt u deze afspelen door op de centrale knop te drukken.
 

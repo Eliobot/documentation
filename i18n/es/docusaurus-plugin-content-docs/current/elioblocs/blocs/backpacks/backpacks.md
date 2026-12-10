@@ -6,10 +6,10 @@ description: "Elioblocs - Mochilas"
 
 Los bloques de mochila te permiten controlar los accesorios de Eliobot.
 
-## TORTUGA DE BOTÓN
+## FLECHAS {#fleches}
 
 :::warning
-Tenga en cuenta que, para poder utilizar Eliobot, debe estar equipado con la mochila de tortuga con botones.
+Para usar este bloque, Eliobot debe estar equipado con el backpack Flechas.
 :::
 
 ### Programa con botones
@@ -20,7 +20,7 @@ Tenga en cuenta que, para poder utilizar Eliobot, debe estar equipado con la moc
 
 **Definición** :
 
-Este bloque te permite usar la mochila con botones de tortuga para controlar a Eliobot.
+Este bloque te permite controlar a Eliobot con el backpack Flechas.
 Registramos las acciones a realizar (avanzar, retroceder, girar a la izquierda, girar a la derecha) para cada botón.
 Luego una vez grabada la secuencia podrás reproducirla presionando el botón central.
 

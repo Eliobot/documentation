@@ -6,10 +6,10 @@ description: "Elioblocs - Rucsacuri"
 
 Blocurile de rucsac vă permit să controlați accesoriile lui Eliobot.
 
-## BUTTON TEST
+## SĂGEȚI {#fleches}
 
 :::warning
-Vă rugăm să rețineți, pentru a putea fi folosit, Eliobot trebuie să fie echipat cu rucsac broască țestoasă cu nasturi.
+Pentru a folosi acest bloc, Eliobot trebuie să fie echipat cu backpack-ul Săgeți.
 :::
 
 ### Program cu butoane
@@ -20,7 +20,7 @@ Vă rugăm să rețineți, pentru a putea fi folosit, Eliobot trebuie să fie ec
 
 **Definiție**:
 
-Acest bloc vă permite să utilizați rucsacul cu butoane broaște țestoasă pentru a controla Eliobot.
+Acest bloc vă permite să controlați Eliobot cu backpack-ul Săgeți.
 Înregistrăm acțiunile de efectuat (înainte, înapoi, întoarcere la stânga, întoarcere la dreapta) pentru fiecare buton.
 Apoi, odată ce secvența este înregistrată, o puteți reda apăsând butonul central.
 

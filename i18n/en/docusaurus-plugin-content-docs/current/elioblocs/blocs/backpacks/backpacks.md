@@ -6,10 +6,10 @@ description: "Elioblocs - Backpacks"
 
 Backpack blocks let you control Eliobot accessories.
 
-## BUTTON TURTLE
+## ARROWS {#fleches}
 
 :::warning
-Please note, to be used, Eliobot must be equipped with the button turtle backpack.
+To use this block, Eliobot must be equipped with the Arrows backpack.
 :::
 
 ### Program with buttons
@@ -20,7 +20,7 @@ Please note, to be used, Eliobot must be equipped with the button turtle backpac
 
 **Definition** :
 
-This block allows you to use the turtle button backpack to control Eliobot.
+This block lets you control Eliobot with the Arrows backpack.
 We record the actions to be performed (forward, backward, turn left, turn right) for each button.
 Then once the sequence is recorded, you can play it by pressing the central button.
 

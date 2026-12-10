@@ -6,10 +6,10 @@ description: "Elioblocs - Backpacks"
 
 Les blocs Backpacks permettent de contrôler les accessoires d'Eliobot.
 
-## TORTUE DE BOUTONS
+## FLÈCHES {#fleches}
 
 :::warning
-Attention pour être utilisé, Eliobot doit être équipé du backpack tortue de boutons.
+Pour l’utiliser, Eliobot doit être équipé du backpack Flèches.
 :::
 
 ### Programmer avec des boutons
@@ -20,7 +20,7 @@ Attention pour être utilisé, Eliobot doit être équipé du backpack tortue de
 
 **Définition** :
 
-Ce bloc permet d'utiliser le backpack boutons tortue pour controler Eliobot.
+Ce bloc permet d'utiliser le backpack Flèches pour contrôler Eliobot.
 On enregistre les actions à réaliser (avancer, reculer, tourner à gauche, tourner à droite) pour chaque bouton.
 Puis une fois la séquence enregistrée, on peut la jouer en appuyant sur le bouton central.
 

@@ -6,10 +6,10 @@ description: "Elioblocs - Rucksäcke"
 
 Backpack-Blöcke ermöglichen die Steuerung von Eliobots Zubehör.
 
-## KNOPFSCHILDKRÖTE
+## PFEILE {#fleches}
 
 :::warning
-Bitte beachten Sie, dass Eliobot mit dem Button-Schildkröten-Rucksack ausgestattet sein muss, um verwendet zu werden.
+Um diesen Block zu nutzen, muss Eliobot mit dem Backpack Pfeile ausgestattet sein.
 :::
 
 ### Programm mit Tasten
@@ -20,7 +20,7 @@ Bitte beachten Sie, dass Eliobot mit dem Button-Schildkröten-Rucksack ausgestat
 
 **Definition**:
 
-Mit diesem Block können Sie den Schildkrötenknopf-Rucksack verwenden, um Eliobot zu steuern.
+Mit diesem Block können Sie Eliobot mit dem Backpack Pfeile steuern.
 Wir erfassen die auszuführenden Aktionen (vorwärts, rückwärts, links abbiegen, rechts abbiegen) für jede Schaltfläche.
 Sobald die Sequenz aufgezeichnet ist, können Sie sie durch Drücken der mittleren Taste abspielen.
 
