@@ -98,7 +98,7 @@ El programa ahora se transmite a su Eliobot. Enciéndelo y admira el trabajo. ¿
 
 ¡Una luz verde (o el color que hayas elegido) parpadeará en tu robot! 🙂
 
-![Texto alternativo](/img/tutorial/elioblocs/blink-led-elioblocs/Sans-titre-1.png)
+![Texto alternativo](/img/tutorial/elioblocs/blink-led-elioblocs/Sans-titre-1.jpg)
 
 Felicitaciones por este nuevo paso en la programación. El siguiente paso es desafiar a Eliobot haciéndolo moverse :) ¿Estás listo para afrontar este nuevo desafío?
 

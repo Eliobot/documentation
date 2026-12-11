@@ -98,7 +98,7 @@ Programul este acum transmis către Eliobot-ul dumneavoastră. Porniți-l și ad
 
 O lumină verde (sau culoarea pe care ați ales-o) va clipi apoi pe robotul dvs.! 🙂
 
-![Text alternativ](/img/tutorial/elioblocs/blink-led-elioblocs/Sans-titre-1.png)
+![Text alternativ](/img/tutorial/elioblocs/blink-led-elioblocs/Sans-titre-1.jpg)
 
 Felicitări pentru acest nou pas în programare. Următorul pas, provoacă-l pe Eliobot făcându-l să se miște :) Ești gata să faci față acestei noi provocări?
 

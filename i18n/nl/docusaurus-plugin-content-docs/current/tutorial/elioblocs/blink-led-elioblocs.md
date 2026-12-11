@@ -98,7 +98,7 @@ Het programma wordt nu naar uw Eliobot verzonden. Zet hem aan en bewonder het we
 
 Er gaat dan een groen lampje (of de kleur die je hebt gekozen) op je robot knipperen! 🙂
 
-![Alt-tekst](/img/tutorial/elioblocs/blink-led-elioblocs/Sans-titre-1.png)
+![Alt-tekst](/img/tutorial/elioblocs/blink-led-elioblocs/Sans-titre-1.jpg)
 
 Gefeliciteerd met deze nieuwe stap in het programmeren. Volgende stap, daag Eliobot uit door hem te laten bewegen :) Ben jij klaar om deze nieuwe uitdaging aan te gaan?
 

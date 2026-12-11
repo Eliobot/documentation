@@ -98,7 +98,7 @@ Das Programm wird nun an Ihren Eliobot übertragen. Schalten Sie es ein und bewu
 
 Anschließend blinkt an Ihrem Roboter ein grünes Licht (oder die von Ihnen gewählte Farbe)! 🙂
 
-![Alt-Text](/img/tutorial/elioblocs/blink-led-elioblocs/Sans-titre-1.png)
+![Alt-Text](/img/tutorial/elioblocs/blink-led-elioblocs/Sans-titre-1.jpg)
 
 Herzlichen Glückwunsch zu diesem neuen Schritt in der Programmierung. Fordern Sie im nächsten Schritt Eliobot heraus, indem Sie ihn bewegen :) Sind Sie bereit, diese neue Herausforderung anzunehmen?
 

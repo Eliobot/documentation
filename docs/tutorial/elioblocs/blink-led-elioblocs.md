@@ -98,7 +98,7 @@ Le programme est désormais transmis à ton Eliobot. Allume-le et admire le trav
 
 Une lumière verte (ou de la couleur que tu as choisie) clignote alors sur ton robot ! 🙂
 
-![Alt text](../../../static/img/tutorial/elioblocs/blink-led-elioblocs/Sans-titre-1.png)
+![Alt text](../../../static/img/tutorial/elioblocs/blink-led-elioblocs/Sans-titre-1.jpg)
 
 Félicitation pour ce nouveau pas en programmation. Prochaine étape, challenger Eliobot en le faisant se déplacer 🙂 Es-tu prêt à relever ce nouveau défi ?
 

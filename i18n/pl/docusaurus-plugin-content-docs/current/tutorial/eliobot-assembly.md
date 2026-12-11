@@ -37,7 +37,7 @@ Otwierając pudełko, znajdziesz wszystkie elementy składające się na Twojego
 
 Dostarczony kabel USB posłuży do programowania, a także do ładowania akumulatora.
 
-![Tekst alternatywny](/img/tutorial/assembly/1-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/1-1024x683.jpg)
 
 
 #### Praktyczny słownik przed rozpoczęciem budowy
@@ -65,9 +65,9 @@ Do tego kroku będziesz potrzebować mocowania silnika i silników.
 Włóż silniki do wsporników, uważając, aby były dobrze ustawione i nie wystawały.
 
 <p align="middle">
-<img src={require('@site/static/img/tutorial/assembly/3-1-1024x683.png').default} width="49%" />
+<img src={require('@site/static/img/tutorial/assembly/3-1-1024x683.jpg').default} width="49%" />
 <img src={require('@site/static/img/blank.png').default} width="2%"/>
-<img src={require('@site/static/img/tutorial/assembly/4-1024x683.png').default} width="49%" />
+<img src={require('@site/static/img/tutorial/assembly/4-1024x683.jpg').default} width="49%" />
 </p>
 
 
@@ -75,19 +75,19 @@ Włóż silniki do wsporników, uważając, aby były dobrze ustawione i nie wys
 
 Do tego kroku potrzebne będą wspornik silnika, karta elektroniczna, 4 śruby i śrubokręt.
 
-![Tekst alternatywny](/img/tutorial/assembly/5-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/5-1024x683.jpg)
 
 Wsuń kabel silnika w otwór w karcie elektronicznej. Bez problemu się wsuną.
 
-![Tekst alternatywny](/img/tutorial/assembly/6-1-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/6-1-1024x683.jpg)
 
 Włóż, a następnie przykręć pierwsze 4 śruby od górnej powierzchni karty elektronicznej. Są 2 na stronę.
 
-![Tekst alternatywny](/img/tutorial/assembly/7-1-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/7-1-1024x683.jpg)
 
 Wciąż na górze Eliobota, podłącz przewody silnika do płytki.
 
-![Tekst alternatywny](/img/tutorial/assembly/8-3.png)
+![Tekst alternatywny](/img/tutorial/assembly/8-3.jpg)
 
 > Uważaj, aby podłączyć prawy silnik do prawego złącza, a lewy do lewego. Jeśli kable zostaną odwrócone, Eliobot zamiast do przodu przesunie się do tyłu i skręci w przeciwnym kierunku.
 
@@ -96,15 +96,15 @@ Wciąż na górze Eliobota, podłącz przewody silnika do płytki.
 
 Na osi silnika znajduje się płaska część, która powinna pokrywać się z prostą częścią pośrodku koła.
 
-![Tekst alternatywny](/img/tutorial/assembly/9-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/9-1024x683.jpg)
 
 Połóż koło płasko na stole (zakrzywioną powierzchnią skierowaną do góry) i włóż oś silnika na środek koła.
 
-![Tekst alternatywny](/img/tutorial/assembly/10-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/10-1024x683.jpg)
 
 Sprawdź, czy oś silnika jest prawidłowo wsunięta całkowicie w koło.
 
-![Tekst alternatywny](/img/tutorial/assembly/11-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/11-1024x683.jpg)
 
 
 ### Krok 5: Montaż koła napinającego – karta elektroniczna
@@ -116,18 +116,18 @@ Koło napinające składa się z 2 skręcanych ze sobą części i małej stalow
 Wsuń całkowicie górę w otwór z tyłu płytki elektronicznej. Aby ułatwić wkręcanie, śruba musi pasować do 2 małych wycięć znajdujących się po obu stronach otworu.
 
 <p align="middle">
-<img src={require('@site/static/img/tutorial/assembly/13-1-1024x683.png').default} width="49%" />
+<img src={require('@site/static/img/tutorial/assembly/13-1-1024x683.jpg').default} width="49%" />
 <img src={require('@site/static/img/blank.png').default} width="2%"/>
-<img src={require('@site/static/img/tutorial/assembly/14-1024x683.png').default} width="49%" />
+<img src={require('@site/static/img/tutorial/assembly/14-1024x683.jpg').default} width="49%" />
 </p>
 
 Można wtedy włożyć kulkę w dolną część koła napinającego, następnie wkręcić ją pod kartę, na wkręconą przed chwilą śrubę
 
-![Tekst alternatywny](/img/tutorial/assembly/15-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/15-1024x683.jpg)
 
 Aby sprawdzić, czy śruba jest prawidłowo włożona, możesz spojrzeć z boku, aby upewnić się, że przylega płasko do karty.
 
-![Tekst alternatywny](/img/tutorial/assembly/16-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/16-1024x683.jpg)
 
 
 ### Krok 6: Instalowanie zderzaków
@@ -138,45 +138,45 @@ Aby chronić Twojego nowego towarzysza i zapewnić jego prawidłowe funkcjonowan
 
 Aby je złożyć, wystarczy umieścić zderzak na robocie przy krawędzi karty.
 
-![Tekst alternatywny](/img/tutorial/assembly/18-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/18-1024x683.jpg)
 
 Następnie przykręć go od dołu 2 śrubami. Następnie zaczynamy ponownie od drugiego.
 
-![Tekst alternatywny](/img/tutorial/assembly/19.png)
+![Tekst alternatywny](/img/tutorial/assembly/19.jpg)
 
 
 ### Krok 7: Instalowanie czujnika linii
 
 Włóż kołki czujnika do złącza pod Eliobotem, zaokrągloną częścią czujnika skierowaną do przodu.
 
-![Tekst alternatywny](/img/tutorial/assembly/20-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/20-1024x683.jpg)
 
 Sprawdź, czy czujnik jest wsunięty do końca i prawidłowo ustawiony, aby działał prawidłowo.
 
-![Tekst alternatywny](/img/tutorial/assembly/21-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/21-1024x683.jpg)
 
 
 ### Krok 8: Instalowanie baterii
 
 Baterię wkłada się jak zwykłą baterię, przed jej włożeniem należy sprawdzić polaryzację (+ i –).
 
-![Tekst alternatywny](/img/tutorial/assembly/22-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/22-1024x683.jpg)
 
 
 ## Tadamie! Oto Eliobot
 
-![Tekst alternatywny](/img/tutorial/assembly/25-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/25-1024x683.jpg)
 
 Uważaj, aby trzymać Eliobota we właściwy sposób!
 Przód to szersza część, a tył to węższa część.
 
 Aby go włączyć, na tylnej lewej krawędzi płytki znajduje się włącznik (tuż obok gniazda USB).
 
-![Tekst alternatywny](/img/tutorial/assembly/23.png)
+![Tekst alternatywny](/img/tutorial/assembly/23.jpg)
 
 Ładowanie baterii jest jak w przypadku telefonu. Wystarczy podłączyć kabel USB Eliobot, a obok gniazda zaświeci się mała dioda LED. Kiedy się wyłączy, oznacza to, że ładowanie zostało zakończone!
 
-![Tekst alternatywny](/img/tutorial/assembly/24-1024x683.png)
+![Tekst alternatywny](/img/tutorial/assembly/24-1024x683.jpg)
 
 Dobra robota, pomyślnie zmontowałeś i uruchomiłeś swojego Eliobota! Jesteś teraz gotowy, aby przejść do następnego kroku: programowania.
 Aby to zrobić przejdź do naszego tutorialu: Pierwszy program.

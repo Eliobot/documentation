@@ -9,7 +9,7 @@ sidebar_position: 2
 W elektronice istnieje nieco jaśniejsza wersja „Hello world!” o nazwie „Blink”, która, jak sama nazwa wskazuje, ma na celu miganie diody LED na karcie w dłoni.
 I dobrze, bo Eliobot wyposażony jest w wielokolorową diodę LED, która pozwoli Ci wyświetlić wybrany kolor!
 
-![tekst alternatywny](/img/tutorial/python/python-blink-led/led-turned-on.bmp)
+![tekst alternatywny](/img/tutorial/python/python-blink-led/led-turned-on.jpg)
 
 Nasz kod zaczniemy od integracji niektórych bibliotek. Są to zestawy już napisanych kodów pozwalających na łatwe dodawanie funkcji.
 

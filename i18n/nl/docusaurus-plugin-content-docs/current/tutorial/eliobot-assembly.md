@@ -37,7 +37,7 @@ Door de doos te openen, vindt u alle elementen waaruit uw nieuwe robot bestaat.
 
 De meegeleverde USB-kabel wordt gebruikt voor het programmeren en voor het opladen van de batterij.
 
-![Alt-tekst](/img/tutorial/assembly/1-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/1-1024x683.jpg)
 
 
 #### De praktische woordenlijst voordat u met de bouw begint
@@ -65,9 +65,9 @@ Voor deze stap heb je de motorsteun en motoren nodig.
 Plaats de motoren in hun steun en zorg ervoor dat ze goed uitgelijnd zijn en niet uitsteken.
 
 <p align="middle">
-<img src={require('@site/static/img/tutorial/assembly/3-1-1024x683.png').default} width="49%" />
+<img src={require('@site/static/img/tutorial/assembly/3-1-1024x683.jpg').default} width="49%" />
 <img src={require('@site/static/img/blank.png').default} width="2%"/>
-<img src={require('@site/static/img/tutorial/assembly/4-1024x683.png').default} width="49%" />
+<img src={require('@site/static/img/tutorial/assembly/4-1024x683.jpg').default} width="49%" />
 </p>
 
 
@@ -75,19 +75,19 @@ Plaats de motoren in hun steun en zorg ervoor dat ze goed uitgelijnd zijn en nie
 
 Voor deze stap heeft u de motorsteun, de elektronische kaart, 4 schroeven en een schroevendraaier nodig.
 
-![Alt-tekst](/img/tutorial/assembly/5-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/5-1024x683.jpg)
 
 Schuif de motorkabel in de opening op de elektronische kaart. Ze glijden er gemakkelijk in.
 
-![Alt-tekst](/img/tutorial/assembly/6-1-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/6-1-1024x683.jpg)
 
 Plaats en schroef de eerste 4 schroeven vanaf de bovenkant van de elektronische kaart vast. Er zijn er 2 per kant.
 
-![Alt-tekst](/img/tutorial/assembly/7-1-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/7-1-1024x683.jpg)
 
 Nog steeds aan de bovenzijde van Eliobot, sluit u de motordraden aan op het bord.
 
-![Alt-tekst](/img/tutorial/assembly/8-3.png)
+![Alt-tekst](/img/tutorial/assembly/8-3.jpg)
 
 > Zorg ervoor dat u de rechtermotor op de rechterconnector aansluit en de linker op de linker. Als de kabels worden omgedraaid, beweegt Eliobot dan achteruit in plaats van vooruit en draait in de tegenovergestelde richting.
 
@@ -96,15 +96,15 @@ Nog steeds aan de bovenzijde van Eliobot, sluit u de motordraden aan op het bord
 
 Er bevindt zich een plat gedeelte op de motoras dat op één lijn moet liggen met het rechte gedeelte in het midden van het wiel.
 
-![Alt-tekst](/img/tutorial/assembly/9-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/9-1024x683.jpg)
 
 Plaats het wiel plat op de tafel (het gebogen oppervlak naar boven gericht) en steek de motoras in het midden van het wiel.
 
-![Alt-tekst](/img/tutorial/assembly/10-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/10-1024x683.jpg)
 
 Controleer of de motoras correct en helemaal in het wiel is geplaatst.
 
-![Alt-tekst](/img/tutorial/assembly/11-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/11-1024x683.jpg)
 
 
 ### Stap 5: Montage van het tussenwiel – Elektronische kaart
@@ -116,18 +116,18 @@ Het tussenwiel bestaat uit 2 delen die aan elkaar geschroefd worden en een klein
 Steek de bovenkant volledig in het gat aan de achterkant van het elektronische bord. Om het schroeven te vergemakkelijken, moet de schroef in de 2 kleine inkepingen aan elke kant van het gat passen.
 
 <p align="middle">
-<img src={require('@site/static/img/tutorial/assembly/13-1-1024x683.png').default} width="49%" />
+<img src={require('@site/static/img/tutorial/assembly/13-1-1024x683.jpg').default} width="49%" />
 <img src={require('@site/static/img/blank.png').default} width="2%"/>
-<img src={require('@site/static/img/tutorial/assembly/14-1024x683.png').default} width="49%" />
+<img src={require('@site/static/img/tutorial/assembly/14-1024x683.jpg').default} width="49%" />
 </p>
 
 Vervolgens kunt u de kogel in het onderste deel van het tussenwiel plaatsen en deze vervolgens onder de kaart schroeven, op de schroef die u zojuist hebt geplaatst
 
-![Alt-tekst](/img/tutorial/assembly/15-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/15-1024x683.jpg)
 
 Om te controleren of de schroef goed is geplaatst, kunt u vanaf de zijkant kijken of deze plat tegen de kaart ligt.
 
-![Alt-tekst](/img/tutorial/assembly/16-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/16-1024x683.jpg)
 
 
 ### Stap 6: De bumpers installeren
@@ -138,45 +138,45 @@ Om je nieuwe metgezel te beschermen en ervoor te zorgen dat hij zo lang mogelijk
 
 Om ze in elkaar te zetten, plaatst u eenvoudig een bumper bovenop de robot aan de rand van de kaart.
 
-![Alt-tekst](/img/tutorial/assembly/18-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/18-1024x683.jpg)
 
 Schroef hem vervolgens van onderaf vast met 2 schroeven. We beginnen dan opnieuw met de tweede.
 
-![Alt-tekst](/img/tutorial/assembly/19.png)
+![Alt-tekst](/img/tutorial/assembly/19.jpg)
 
 
 ### Stap 7: De lijnsensor installeren
 
 Steek de sensorpinnen in de connector onder Eliobot, met het ronde deel van de sensor naar voren gericht.
 
-![Alt-tekst](/img/tutorial/assembly/20-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/20-1024x683.jpg)
 
 Controleer of de sensor helemaal is ingebracht en goed is uitgelijnd, zodat deze correct functioneert.
 
-![Alt-tekst](/img/tutorial/assembly/21-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/21-1024x683.jpg)
 
 
 ### Stap 8: De batterij installeren
 
 De batterij wordt geplaatst zoals een conventionele batterij, controleer de polariteit (+ en –) voordat u deze plaatst.
 
-![Alt-tekst](/img/tutorial/assembly/22-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/22-1024x683.jpg)
 
 
 ## Tadam! Hier is Eliobot
 
-![Alt-tekst](/img/tutorial/assembly/25-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/25-1024x683.jpg)
 
 Zorg ervoor dat u Eliobot op de juiste manier vasthoudt!
 De voorkant is het bredere deel en de achterkant is het smallere deel.
 
 Om het in te schakelen, bevindt zich een schakelaar aan de linkerachterrand van het bord (direct naast de USB-aansluiting).
 
-![Alt-tekst](/img/tutorial/assembly/23.png)
+![Alt-tekst](/img/tutorial/assembly/23.jpg)
 
 Om de batterij op te laden, is het net als met een telefoon. Sluit eenvoudig de Eliobot USB-kabel aan en u ziet een klein LED-lampje naast het stopcontact branden. Als hij uitgaat, betekent dit dat hij klaar is met opladen!
 
-![Alt-tekst](/img/tutorial/assembly/24-1024x683.png)
+![Alt-tekst](/img/tutorial/assembly/24-1024x683.jpg)
 
 Goed gedaan, je hebt je Eliobot met succes gemonteerd en ingeschakeld! U bent nu klaar om door te gaan naar de volgende stap: programmeren.
 Ga hiervoor naar onze volgende tutorial: Eerste programma.

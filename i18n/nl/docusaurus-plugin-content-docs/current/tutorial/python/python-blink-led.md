@@ -9,7 +9,7 @@ sidebar_position: 2
 In de elektronica is er een iets helderdere versie van "Hallo wereld!" genaamd "Blink", dat, zoals de naam al doet vermoeden, tot doel heeft een LED op de kaart in uw hand te laten knipperen.
 En dat is maar goed ook, want Eliobot is uitgerust met een LED, die veelkleurig is, waardoor je de kleur van jouw keuze kunt weergeven!
 
-![alt-tekst](/img/tutorial/python/python-blink-led/led-turned-on.bmp)
+![alt-tekst](/img/tutorial/python/python-blink-led/led-turned-on.jpg)
 
 We beginnen onze code met het integreren van enkele bibliotheken. Dit zijn sets van reeds geschreven codes waarmee we eenvoudig functies kunnen toevoegen.
 

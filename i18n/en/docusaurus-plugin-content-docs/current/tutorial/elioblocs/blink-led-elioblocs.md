@@ -98,7 +98,7 @@ The program is now transmitted to your Eliobot. Turn it on and admire the work. 
 
 A green light (or the color you have chosen) will then flash on your robot! 🙂
 
-![Alt ​​text](/img/tutorial/elioblocs/blink-led-elioblocs/Sans-titre-1.png)
+![Alt ​​text](/img/tutorial/elioblocs/blink-led-elioblocs/Sans-titre-1.jpg)
 
 Congratulations on this new step in programming. Next step, challenge Eliobot by making him move :) Are you ready to take on this new challenge?
 

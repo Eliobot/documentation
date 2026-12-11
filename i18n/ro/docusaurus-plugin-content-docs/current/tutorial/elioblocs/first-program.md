@@ -56,7 +56,7 @@ Faceți clic pe categoria „Bucle”, apoi luați blocul „Repetare la infinit
 
 Acum este momentul să vă conectați robotul Eliobot folosind cablul USB dacă nu ați făcut-o deja.
 
-![Text alternativ](/img/tutorial/elioblocs/first-program/first_program_4.gif)
+![Text alternativ](/img/tutorial/elioblocs/first-program/first_program_4.webp)
 
 > Puteți vedea un mic LED aprinzând chiar lângă priză pentru a vă anunța că Eliobot își încarcă bateria.
 
@@ -72,7 +72,7 @@ Trimiteți programul dvs. către Eliobot făcând clic pe butonul „Program” 
 
 Programul este acum trimis către Eliobot. Porniți-l, plasați-l pe linia neagră de pe spatele instrucțiunilor și urmăriți-l cum face trucuri urmând linia!
 
-![Text alternativ](/img/tutorial/elioblocs/first-program/first_program_6.gif)
+![Text alternativ](/img/tutorial/elioblocs/first-program/first_program_6.webp)
 
 Felicitări pentru acest prim pas către programare. Următorul pas, fă-l pe Eliobot să lumineze toate culorile!
 

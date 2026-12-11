@@ -98,7 +98,7 @@ Program został teraz przesłany do Twojego Eliobota. Włącz i podziwiaj pracę
 
 Następnie na Twoim robocie zacznie migać zielone światło (lub kolor, który wybrałeś)! 🙂
 
-![Tekst alternatywny](/img/tutorial/elioblocs/blink-led-elioblocs/Sans-titre-1.png)
+![Tekst alternatywny](/img/tutorial/elioblocs/blink-led-elioblocs/Sans-titre-1.jpg)
 
 Gratulujemy nowego kroku w programowaniu. Następny krok, rzuć wyzwanie Eliobotowi, zmuszając go do ruchu :) Czy jesteś gotowy podjąć to nowe wyzwanie?
 

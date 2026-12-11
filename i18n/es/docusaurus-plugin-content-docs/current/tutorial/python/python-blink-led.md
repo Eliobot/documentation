@@ -9,7 +9,7 @@ sidebar_position: 2
 En electrónica hay una versión un poco más brillante de “¡Hola mundo!” llamado "Blink" que, como su nombre indica, tiene como objetivo hacer parpadear un LED en la tarjeta que tiene en la mano.
 ¡Y eso es bueno ya que Eliobot está equipado con un LED multicolor que te permitirá mostrar el color que elijas!
 
-![texto alternativo](/img/tutorial/python/python-blink-led/led-turned-on.bmp)
+![texto alternativo](/img/tutorial/python/python-blink-led/led-turned-on.jpg)
 
 Comenzaremos nuestro código integrando algunas bibliotecas. Estos son conjuntos de códigos ya escritos que nos permiten agregar funciones fácilmente.
 

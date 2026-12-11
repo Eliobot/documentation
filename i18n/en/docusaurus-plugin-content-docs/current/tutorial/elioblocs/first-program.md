@@ -56,7 +56,7 @@ Click on the “Loops” category then take the “Repeat indefinitely” block.
 
 Now is the time to plug in your Eliobot robot using the USB cable if you haven't already done so.
 
-![Alt ​​text](/img/tutorial/elioblocs/first-program/first_program_4.gif)
+![Alt ​​text](/img/tutorial/elioblocs/first-program/first_program_4.webp)
 
 > You can see a small LED light up right next to the socket to let you know that Eliobot is charging its battery.
 
@@ -72,7 +72,7 @@ Send your program to Eliobot by clicking on the “Program” button at the top 
 
 The program is now sent to Eliobot. Turn it on, place it on the black line on the back of the instructions and watch it do tricks following the line!
 
-![Alt ​​text](/img/tutorial/elioblocs/first-program/first_program_6.gif)
+![Alt ​​text](/img/tutorial/elioblocs/first-program/first_program_6.webp)
 
 Congratulations on this first step towards programming. Next step, make Eliobot flash all the colors!
 

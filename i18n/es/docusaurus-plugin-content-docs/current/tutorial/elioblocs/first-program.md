@@ -56,7 +56,7 @@ Haga clic en la categoría "Bucles" y luego seleccione el bloque "Repetir indefi
 
 Ahora es el momento de enchufar tu robot Eliobot mediante el cable USB si aún no lo has hecho.
 
-![Texto alternativo](/img/tutorial/elioblocs/first-program/first_program_4.gif)
+![Texto alternativo](/img/tutorial/elioblocs/first-program/first_program_4.webp)
 
 > Puedes ver una pequeña luz LED justo al lado del enchufe para informarte que Eliobot está cargando su batería.
 
@@ -72,7 +72,7 @@ Envía tu programa a Eliobot haciendo clic en el botón "Programa" en la parte s
 
 El programa ahora se envía a Eliobot. ¡Enciéndelo, colócalo en la línea negra en la parte posterior de las instrucciones y observa cómo hace trucos siguiendo la línea!
 
-![Texto alternativo](/img/tutorial/elioblocs/first-program/first_program_6.gif)
+![Texto alternativo](/img/tutorial/elioblocs/first-program/first_program_6.webp)
 
 Felicitaciones por este primer paso hacia la programación. ¡El siguiente paso es hacer que Eliobot muestre todos los colores!
 

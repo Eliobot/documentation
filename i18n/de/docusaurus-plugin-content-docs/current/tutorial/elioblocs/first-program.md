@@ -56,7 +56,7 @@ Klicken Sie auf die Kategorie „Loops“ und wählen Sie dann den Block „Auf 
 
 Jetzt ist es an der Zeit, Ihren Eliobot-Roboter über das USB-Kabel anzuschließen, falls Sie dies noch nicht getan haben.
 
-![Alt-Text](/img/tutorial/elioblocs/first-program/first_program_4.gif)
+![Alt-Text](/img/tutorial/elioblocs/first-program/first_program_4.webp)
 
 > Direkt neben der Steckdose leuchtet eine kleine LED auf, um Sie darüber zu informieren, dass Eliobot seinen Akku lädt.
 
@@ -72,7 +72,7 @@ Senden Sie Ihr Programm an Eliobot, indem Sie oben rechts auf die Schaltfläche 
 
 Das Programm wird nun an Eliobot gesendet. Schalten Sie es ein, platzieren Sie es auf der schwarzen Linie auf der Rückseite der Anleitung und beobachten Sie, wie es der Linie folgend Tricks ausführt!
 
-![Alt-Text](/img/tutorial/elioblocs/first-program/first_program_6.gif)
+![Alt-Text](/img/tutorial/elioblocs/first-program/first_program_6.webp)
 
 Herzlichen Glückwunsch zu diesem ersten Schritt in Richtung Programmierung. Im nächsten Schritt lassen Sie Eliobot alle Farben blinken!
 

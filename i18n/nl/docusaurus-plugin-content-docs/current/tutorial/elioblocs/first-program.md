@@ -56,7 +56,7 @@ Klik op de categorie "Loops" en neem vervolgens het blok "Voor onbepaalde tijd h
 
 Dit is het moment om uw Eliobot-robot aan te sluiten met de USB-kabel, als u dat nog niet heeft gedaan.
 
-![Alt-tekst](/img/tutorial/elioblocs/first-program/first_program_4.gif)
+![Alt-tekst](/img/tutorial/elioblocs/first-program/first_program_4.webp)
 
 > Je ziet een klein LED-lampje direct naast het stopcontact branden om je te laten weten dat Eliobot zijn batterij oplaadt.
 
@@ -72,7 +72,7 @@ Stuur uw programma naar Eliobot door rechtsboven op de knop “Programma” te k
 
 Het programma wordt nu naar Eliobot verzonden. Zet hem aan, plaats hem op de zwarte lijn op de achterkant van de handleiding en kijk hoe hij trucjes doet terwijl hij de lijn volgt!
 
-![Alt-tekst](/img/tutorial/elioblocs/first-program/first_program_6.gif)
+![Alt-tekst](/img/tutorial/elioblocs/first-program/first_program_6.webp)
 
 Gefeliciteerd met deze eerste stap op weg naar programmeren. Volgende stap: laat Eliobot alle kleuren flitsen!
 

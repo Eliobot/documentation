@@ -56,7 +56,7 @@ Fai clic sulla categoria "Loop" quindi prendi il blocco "Ripeti indefinitamente"
 
 Ora è il momento di collegare il tuo robot Eliobot utilizzando il cavo USB, se non l'hai già fatto.
 
-![Testo alternativo](/img/tutorial/elioblocs/first-program/first_program_4.gif)
+![Testo alternativo](/img/tutorial/elioblocs/first-program/first_program_4.webp)
 
 > Puoi vedere un piccolo LED accendersi proprio accanto alla presa per farti sapere che Eliobot sta caricando la batteria.
 
@@ -72,7 +72,7 @@ Invia il tuo programma a Eliobot cliccando sul pulsante “Programma” in alto 
 
 Il programma è ora inviato a Eliobot. Accendilo, posizionalo sulla linea nera sul retro delle istruzioni e guardalo fare acrobazie seguendo la linea!
 
-![Testo alternativo](/img/tutorial/elioblocs/first-program/first_program_6.gif)
+![Testo alternativo](/img/tutorial/elioblocs/first-program/first_program_6.webp)
 
 Congratulazioni per questo primo passo verso la programmazione. Il prossimo passo: fai lampeggiare Eliobot di tutti i colori!
 

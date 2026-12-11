@@ -56,7 +56,7 @@ Kliknij kategorię „Pętle”, a następnie wybierz blok „Powtarzaj w niesko
 
 Nadszedł czas, aby podłączyć robota Eliobot za pomocą kabla USB, jeśli jeszcze tego nie zrobiłeś.
 
-![Tekst alternatywny](/img/tutorial/elioblocs/first-program/first_program_4.gif)
+![Tekst alternatywny](/img/tutorial/elioblocs/first-program/first_program_4.webp)
 
 > Tuż obok gniazdka zapala się mała dioda LED, która informuje, że Eliobot ładuje akumulator.
 
@@ -72,7 +72,7 @@ Wyślij swój program do Eliobota, klikając przycisk „Program” w prawym gó
 
 Program jest teraz wysyłany do Eliobota. Włącz go, umieść na czarnej linii z tyłu instrukcji i obserwuj, jak wykonuje sztuczki zgodnie z linią!
 
-![Tekst alternatywny](/img/tutorial/elioblocs/first-program/first_program_6.gif)
+![Tekst alternatywny](/img/tutorial/elioblocs/first-program/first_program_6.webp)
 
 Gratuluję pierwszego kroku w kierunku programowania. Następny krok, spraw, aby Eliobot migał wszystkimi kolorami!
 
